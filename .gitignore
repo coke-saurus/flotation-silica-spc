@@ -1,0 +1,21 @@
+# 원본 데이터: 용량이 크고 Kaggle에서 받을 수 있으므로 저장소에 올리지 않음
+data/raw/*
+!data/raw/.gitkeep
+
+# 파이썬·주피터 부산물
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 가상환경
+.venv/
+venv/
+
+# OS·에디터 부산물
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+
+# 개인 전략 문서 (면접 대비용, 공개하지 않음)
+반도체 소재 QC 포트폴리오 미니 프로젝트 로드맵.md
